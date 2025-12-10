@@ -1,0 +1,39 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Logs
+*.log
+
+# Android Captures
+captures/
+
+# Kotlin
+*.kotlin_module
+
+# Jetpack Compose previews
+*/build/
+*/captures/
+
+# Misc
+*.class
+*.apk
+*.aab
+
+# Generated files
+out/
